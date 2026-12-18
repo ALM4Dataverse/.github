@@ -1,0 +1,4 @@
+version: 2
+# This repository contains only organization profile files and has no package
+# manifests or workflows to update.
+updates: []
